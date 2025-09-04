@@ -3,4 +3,4 @@
   publish = ".netlify/output/public"
 
 [[plugins]]
-  package = "@netlify/next"
+  package = "@netlify/plugin-nextjs"
